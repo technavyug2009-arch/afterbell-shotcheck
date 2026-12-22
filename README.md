@@ -49,4 +49,4 @@ Output includes duration, number of valid shots, and issues with frame and secon
 
 ## Release status
 
-Private review candidate. No proprietary Pacifier internals, third-party assets, private scripts or media are included. See LICENSE.proposed.txt for licensing review; the MIT license has not yet been granted.
+Public source release. No proprietary Pacifier internals, third-party assets, private scripts or media are included. See [LICENSE](LICENSE) for the MIT license.
